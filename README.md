@@ -15,19 +15,21 @@ Seating chart for a dinner party named after people in the Epstein files. Picks 
 
 ### Are You Drunk?
 
-Estimates how much more you should drink to reach legendary. Widmark formula, Flask app, deployed to Docker Swarm with Prometheus + Grafana.
+Tells you how many more drinks to reach legendary using the Widmark formula. Flask app deployed to Docker Swarm with Prometheus + Grafana.
 
 [**Source**](https://github.com/julian-heidt/are-you-drunk)
 
 ## Also here
 
-- [**ci-standards**](https://github.com/julian-heidt/ci-standards) — Shared CI baseline, secret scan, AI PR review, repo protection. Every one of my repos runs the same checks.
-- [**AI Developer in a Day**](https://github.com/kizantech/AIDeveloperInADay) — One-day Microsoft AI workshop I helped write. Challenges on RAG, MCP, and agent orchestration.
-- [**2022 Robot Project**](https://github.com/LakotaRobotics1038/2022RobotProject) — FRC 2022 code. Wrote the shooter code and one autonomous sequence. Commit: "fixed the shooter doing the harlem shake".
+[ci-standards](https://github.com/julian-heidt/ci-standards) runs the same CI checks on every one of my repos: secret scan, AI PR review, and repo protection.
+
+[AI Developer in a Day](https://github.com/kizantech/AIDeveloperInADay) is a one-day Microsoft AI workshop I helped write. Challenges on RAG, MCP, and agent orchestration.
+
+[2022 Robot Project](https://github.com/LakotaRobotics1038/2022RobotProject) is FRC 2022 code. Wrote the shooter code and one autonomous sequence. Commit: "fixed the shooter doing the harlem shake".
 
 ## Also I
 
-Off hours I photograph places, festivals and cars. They're on [julian-heidt.com](https://www.julian-heidt.com).
+Off hours I photograph places, festivals and cars. They are on [julian-heidt.com](https://www.julian-heidt.com).
 
 [Software CV](https://www.julian-heidt.com/software) · Email: [email@example.com](mailto:email@example.com)
 
