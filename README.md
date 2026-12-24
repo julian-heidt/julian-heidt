@@ -1,20 +1,9 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-narrow.svg">
-  <img src="assets/header.svg" width="100%" alt="Julian Heidt, software developer working on AI and DevOps">
+  <img src="assets/header.svg" width="100%" alt="Julian Heidt">
 </picture>
 
-> "fixed the shooter doing the harlem shake."
-> <br><sub><a href="https://github.com/LakotaRobotics1038/2022RobotProject/commit/eac505fc1da9f0f62471248e3e6cda6727ff7bac">A real commit of mine</a>, March 2022</sub>
-
-I'm a software developer at [KiZAN Technologies](https://github.com/kizantech) in Louisville, KY. I work on AI and DevOps, and I build things because it's fun.
-
-## About me
-
-- **Building** AI agents that triage issues, review changes and watch services on my own Docker Swarm cluster.
-- **Running** local models behind a LiteLLM gateway on my own hardware.
-- **Learning** Microsoft Agent Framework.
-- **Ask me about** MCP, local models, CI/CD or FRC robot code.
-- **Fun fact:** I led controls programming for FIRST Robotics Team 1038 in high school.
+Hey, I'm Julian. I'm an AI developer at [KiZAN](https://github.com/kizantech). I help clients identify business problems and develop solutions using custom code and Microsoft services. In my free time I like to build small goofy apps, and [take photos](https://www.julian-heidt.com)!
 
 ## Certifications
 
@@ -52,7 +41,7 @@ Also Microsoft Applied Skills: Create Agents in Microsoft Copilot Studio.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/pipeline-narrow.svg">
-  <img src="assets/pipeline.svg" width="100%" alt="Pull request, secret scan and linters, AI review, my approval, auto-merge, deploy to Docker Swarm">
+  <img src="assets/pipeline.svg" width="100%" alt="Agent development, baseline tests, agent review, human review, automated deployment">
 </picture>
 
 ## Featured projects
