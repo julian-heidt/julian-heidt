@@ -1,26 +1,42 @@
-I build AI applications on Azure at KiZAN Technologies. That includes retrieval, multi-agent and MCP work in C#, Python and TypeScript, and I own the work from requirements through production. In high school I led the controls programming for Lakota Robotics 1038, a FIRST Robotics team. Away from work I run language models on my own hardware.
+# I build things that people talk about
 
-### Now
+**Developer.** Focus: AI, DevOps, and fun projects that run from my homelab.
 
-- I'm building Anynote, a self-hosted tool for capturing ideas. The code is private.
-- I'm learning Microsoft Agent Framework. I helped move a workshop's challenges onto it.
-- Ask me about MCP, running models locally behind a gateway, or FRC robot code.
-- Off hours I photograph places, festivals and cars. They're on [julian-heidt.com](https://www.julian-heidt.com).
+![](.github/evil-blunts.jpg)
+![](.github/are-you-drunk.jpg)
 
-### Public code
+## What I build
 
-**[ci-standards](https://github.com/julian-heidt/ci-standards)**<br>Shared CI for my repos. Each pull request gets a secret scan over the full git history, the linters that match the repo's files and an AI review comment. Main stays locked until the checks pass and I approve.<br><sub>Python · GitHub Actions</sub>
+### Evil Blunts
 
-**[jellyfin-media-stack](https://github.com/julian-heidt/jellyfin-media-stack)**<br>This Compose stack runs a self-hosted Jellyfin server. Sonarr and Radarr manage the library, and Nginx Proxy Manager puts it behind HTTPS.<br><sub>Docker Compose</sub>
+Seating chart for a dinner party named after people in the Epstein files. Picks 3-7 guests. The seating table changes every time.
 
-**[AI Developer in a Day](https://github.com/kizantech/AIDeveloperInADay)**<br>This is the student repo for a one-day Microsoft AI workshop. I helped build it with other contributors, including Microsoft engineers, and wrote challenges on RAG, MCP and multi-agent orchestration. [44 of the repo's commits](https://github.com/kizantech/AIDeveloperInADay/commits?author=julian-heidt) are mine. I helped deliver and proctor three sessions. The largest had 150 attendees.<br><sub>Python · Semantic Kernel · Azure AI Foundry</sub>
+[**Source**](https://github.com/julian-heidt/Epstein-Blunt-Rotations)
 
-**[2022RobotProject](https://github.com/LakotaRobotics1038/2022RobotProject)**<br>This is team 1038's code for the 2022 FRC season. I wrote the first versions of the shooter and hood code, which set flywheel speed and hood angle from the Limelight camera's distance to the hub. I also wrote an early two-ball autonomous routine. One of my commits from that March reads "fixed the shooter doing the harlem shake."<br><sub>Java · WPILib</sub>
+### Are You Drunk?
 
-### Certifications
+Tells you how many more drinks to reach legendary using the Widmark formula. Flask app deployed to Docker Swarm with Prometheus + Grafana.
 
-- Microsoft Certified: Azure AI Engineer Associate (AI-102), May 2026
-- Microsoft Applied Skills: Create Agents in Microsoft Copilot Studio, September 2025
-- Azure AI Fundamentals (AI-900), Azure Fundamentals (AZ-900) and Microsoft 365 Fundamentals (MS-900)
+[**Source**](https://github.com/julian-heidt/are-you-drunk)
 
-Write to me at [julian.heidt@gmail.com](mailto:julian.heidt@gmail.com). My CV is at [julian-heidt.com/software](https://www.julian-heidt.com/software).
+## Also here
+
+[ci-standards](https://github.com/julian-heidt/ci-standards) runs the same CI checks on every one of my repos: secret scan, AI PR review, and repo protection.
+
+[AI Developer in a Day](https://github.com/kizantech/AIDeveloperInADay) is a one-day Microsoft AI workshop I helped write. Challenges on RAG, MCP, and agent orchestration.
+
+[2022 Robot Project](https://github.com/LakotaRobotics1038/2022RobotProject) is FRC 2022 code. Wrote the shooter code and one autonomous sequence. Commit: "fixed the shooter doing the harlem shake".
+
+## Also I
+
+Off hours I photograph places, festivals and cars. They are on [julian-heidt.com](https://www.julian-heidt.com).
+
+[Software CV](https://www.julian-heidt.com/software) · Email: [email@example.com](mailto:email@example.com)
+
+---
+
+<details><summary>Fun stats</summary>
+
+**Projects:** 2
+
+</details>
