@@ -1,7 +1,9 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/header-narrow.svg">
-  <img src="assets/header.svg" width="100%" alt="Julian Heidt">
-</picture>
+<a href="https://www.julian-heidt.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-narrow.png">
+    <img src="assets/banner.png" width="100%" alt="Julian Heidt, AI developer">
+  </picture>
+</a>
 
 Hey, I'm Julian. I'm an AI developer at [KiZAN](https://github.com/kizantech). I help clients identify business problems and develop solutions using custom code and Microsoft services. In my free time I like to build small goofy apps, and [take photos](https://www.julian-heidt.com)!
 
