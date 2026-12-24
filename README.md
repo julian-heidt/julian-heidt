@@ -1,7 +1,9 @@
 <a href="https://www.julian-heidt.com">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/banner-narrow.png">
-    <img src="assets/banner.png" width="100%" alt="Julian Heidt, AI developer">
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-narrow-dark.png">
+    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/banner-narrow-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" width="100%" alt="Julian Heidt, AI developer">
   </picture>
 </a>
 
@@ -42,8 +44,10 @@ Also Microsoft Applied Skills: Create Agents in Microsoft Copilot Studio.
 ## How my apps ship
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/pipeline-narrow.svg">
-  <img src="assets/pipeline.svg" width="100%" alt="Agent development, baseline tests, agent review, human review, automated deployment">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/pipeline-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/pipeline-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+  <img src="assets/pipeline-light.svg" width="100%" alt="Agent development, baseline tests, agent review, human review, automated deployment">
 </picture>
 
 ## Featured projects
